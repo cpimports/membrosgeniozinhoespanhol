@@ -15,7 +15,6 @@ import {
 } from 'lucide-react';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
-import { CommunitySection } from './components/CommunitySection';
 import { ActivityCard } from './components/ActivityCard';
 import { ActivityModal } from './components/ActivityModal';
 import { ExtraActivitiesSection } from './components/ExtraActivitiesSection';
@@ -81,9 +80,6 @@ export const App: React.FC = () => {
 
             {/* Hero */}
             <Hero />
-
-            {/* Community Section */}
-            <CommunitySection />
 
             {/* Catalog Section */}
             <div className="space-y-6">

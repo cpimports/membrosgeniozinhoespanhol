@@ -1,0 +1,37 @@
+[
+  {
+    "id": "alfabetizacao",
+    "name": "Alfabetização",
+    "icon": "ICON"
+  },
+  {
+    "id": "numeros",
+    "name": "Números",
+    "icon": "ICON"
+  },
+  {
+    "id": "sensoriais",
+    "name": "Atividades sensoriais",
+    "icon": "ICON"
+  },
+  {
+    "id": "ensino-completo",
+    "name": "Ensino Completo",
+    "icon": "ICON"
+  },
+  {
+    "id": "jogos-educativos",
+    "name": "Jogos Educativos",
+    "icon": "ICON"
+  },
+  {
+    "id": "novidades",
+    "name": "Novidades",
+    "icon": "ICON"
+  },
+  {
+    "id": "atividades-extras",
+    "name": "Atividades Extras",
+    "icon": "ICON"
+  }
+]

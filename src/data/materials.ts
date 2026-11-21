@@ -3,9 +3,9 @@ import { Material } from '../types';
 export const materials: Material[] = [
   {
     "id": "59",
-    "title": "Atividades de Ciências para Autistas",
+    "title": "Actividades de ciencias para niños con autismo",
     "category": "Novidades",
-    "thumbnailUrl": "https://i.imgur.com/MVMjffR.png",
+    "thumbnailUrl": "/cards/id59-actividades-de-ciencias.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/2/folders/12A4UDyNxW7r2E_sz3s7U8Eig4Tpeqywn",
     "isFavorite": false,
     "aiHint": "science activities autism"
@@ -48,108 +48,108 @@ export const materials: Material[] = [
   },
   {
     "id": "1",
-    "title": "Sabe Ler - Autismo",
+    "title": "Sabe leer el autismo",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/SvaWc91.jpeg",
+    "thumbnailUrl": "/cards/id01-sabe-leer-autismo.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/14qQNTkDYdEyBaJEROknqnEt0Imkg4XXr",
     "isFavorite": true,
     "aiHint": "child drawing"
   },
   {
     "id": "2",
-    "title": "Não Sabe Ler - Autismo",
+    "title": "No sabe leer autismo",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/YmcoxnN.jpeg",
+    "thumbnailUrl": "/cards/id02-no-sabe-leer-autismo.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/1b-b9IpMcNdMqDWxktQlw_As4C1gUf1V1",
     "isFavorite": false,
     "aiHint": "child pointing"
   },
   {
     "id": "18",
-    "title": "Vamos escrever",
+    "title": "¿Vamos a escribir?",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/vhEaEg6.png",
+    "thumbnailUrl": "/cards/id18-vamos-a-escribir.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/1QpAQ6faz1eWcW2ue4e2k6f8Eeeq-iN2S",
     "isFavorite": false,
     "aiHint": "writing practice"
   },
   {
     "id": "19",
-    "title": "Uno da leitura",
+    "title": "Uno de la lectura",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/OKwmJd8.png",
+    "thumbnailUrl": "/cards/id19-uno-de-la-lectura.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/1rQniGYnUN_sT9bq57wcGFiUE9yw79BWw",
     "isFavorite": false,
     "aiHint": "reading game"
   },
   {
     "id": "26",
-    "title": "Nome Próprio",
+    "title": "Analizando el nombre propio",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/1MVMlOW.png",
+    "thumbnailUrl": "/cards/id26-nombre-propio.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/1KnZLIrj5lVWCFzidzwKz3icIYkRObHLi",
     "isFavorite": false,
     "aiHint": "name writing"
   },
   {
     "id": "8",
-    "title": "Caligrafia",
+    "title": "Cuaderno de práctica de la letra cursiva",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/tRpQRss.png",
+    "thumbnailUrl": "/cards/id08-letra-cursiva.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/1MQJbnDiYW1w0SjrzGRYokFDwRT_DAWnU",
     "isFavorite": true,
     "aiHint": "tracing lines"
   },
   {
     "id": "34",
-    "title": "Escreva as silabas",
+    "title": "Actividades de alfabetización - Sílabas",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/aDFuER0.png",
+    "thumbnailUrl": "/cards/id34-silabas.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/1nkPv-pmbEC2QHDxEPl155-Pq34ex2Dkj",
     "isFavorite": false,
     "aiHint": "writing syllables"
   },
   {
     "id": "33",
-    "title": "Escrita maluca",
+    "title": "Escritura divertida",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/Q71cI03.png",
+    "thumbnailUrl": "/cards/id33-escritura-divertida.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/1MRdHra0aDU04PwIfQygjmxb1XrF1dooR",
     "isFavorite": false,
     "aiHint": "creative writing"
   },
   {
     "id": "32",
-    "title": "Fluência leitora",
+    "title": "Kit fluidez lectora",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/AObZwIN.png",
+    "thumbnailUrl": "/cards/id32-kit-fluidez-lectora.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/2/folders/1hbv7gmSDPlYdAJvg65ucvpQ7SHIfaioh",
     "isFavorite": false,
     "aiHint": "reading fluency"
   },
   {
     "id": "17",
-    "title": "Vogais Fônicas",
+    "title": "Vocales Fónicas",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/52IlwNO.png",
+    "thumbnailUrl": "/cards/id17-vocales-fonicas.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/1Ylq98saTlody6Rse-rK67j0bh-caLR8T",
     "isFavorite": false,
     "aiHint": "vowels phonics"
   },
   {
     "id": "29",
-    "title": "Interpretação de texto",
+    "title": "Lectura e interpretación",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/6hpNx9P.png",
+    "thumbnailUrl": "/cards/id29-lectura-e-interpretacion.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/1mlpZtbw-bMmobRePp4ZTRavW74uZnMj3",
     "isFavorite": false,
     "aiHint": "text interpretation"
   },
   {
     "id": "25",
-    "title": "Que horas são",
+    "title": "¿Qué hora es?",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/GfrBAXF.png",
+    "thumbnailUrl": "/cards/id25-que-hora-es.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/1inGZVdf16B4G0VgnjyPUy4j2PAoEMUVD",
     "isFavorite": false,
     "aiHint": "telling time"
@@ -158,25 +158,25 @@ export const materials: Material[] = [
     "id": "31",
     "title": "Historias",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/pMrrMPw.png",
+    "thumbnailUrl": "/cards/id31-historias.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/1uqwk0ZTh5Xe9g8fLWpeCSfKP7nGir1_d",
     "isFavorite": false,
     "aiHint": "story time"
   },
   {
     "id": "36",
-    "title": "Embaralhe as letras",
+    "title": "Ordena las letras",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/fzBH8d8.png",
+    "thumbnailUrl": "/cards/id36-ordena-las-letras.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/155ka2G-Z5Qn5-0kawPdKHOB7dJZ62ZOI",
     "isFavorite": false,
     "aiHint": "unscramble letters"
   },
   {
     "id": "50",
-    "title": "Alfabeto das boquinhas",
+    "title": "El alfabeto de las boquitas",
     "category": "Alfabetização",
-    "thumbnailUrl": "https://i.imgur.com/QnaQlOr.png",
+    "thumbnailUrl": "/cards/id50-alfabeto-de-las-boquitas.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/12JHT9ez2-C56hdZLHnx5ygMu7VIylJv7",
     "isFavorite": false,
     "aiHint": "mouth alphabet"
@@ -192,9 +192,9 @@ export const materials: Material[] = [
   },
   {
     "id": "5",
-    "title": "Formas Geométricas",
+    "title": "Figuras Geométricas",
     "category": "Números",
-    "thumbnailUrl": "https://i.imgur.com/W4FXEcV.jpeg",
+    "thumbnailUrl": "/cards/id05-figuras-geometricas.jpg",
     "pdfUrl": "https://drive.google.com/drive/u/4/folders/1kWWJU3fIVzuuXNgk9hx4UKhBUup-LBwq",
     "isFavorite": false,
     "aiHint": "geometric shapes"

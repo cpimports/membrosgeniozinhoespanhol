@@ -8,21 +8,21 @@ export const Header: React.FC = () => {
         <div className="flex items-center gap-3">
           <img
             src="https://i.imgur.com/29Kp6BM.png"
-            alt="Gêniozinho em Ação Logo"
+            alt="Geniecito en Acción Logo"
             className="w-10 h-10 object-contain"
           />
           <div>
             <div className="flex items-center gap-2">
               <span className="font-bold text-lg text-primary tracking-tight">
-                Gêniozinho em Ação
+                Geniecito en Acción
               </span>
               <div className="rounded-full border transition-colors bg-amber-100 text-amber-800 border-amber-300 text-xs font-semibold px-2 py-0.5 flex items-center gap-1">
                 <Sparkles className="w-3 h-3 text-amber-600" />
-                Membro VIP
+                Miembro VIP
               </div>
             </div>
             <p className="text-xs text-muted-foreground hidden sm:block">
-              Portal Exclusivo de Materiais Educativos
+              Portal Exclusivo de Materiales Educativos
             </p>
           </div>
         </div>

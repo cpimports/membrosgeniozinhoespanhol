@@ -2,15 +2,6 @@ import { Material } from '../types';
 
 export const materials: Material[] = [
   {
-    "id": "59",
-    "title": "Actividades de ciencias para niños con autismo",
-    "category": "Novidades",
-    "thumbnailUrl": "/cards/id59-actividades-de-ciencias.jpg",
-    "pdfUrl": "https://drive.google.com/drive/u/2/folders/12A4UDyNxW7r2E_sz3s7U8Eig4Tpeqywn",
-    "isFavorite": false,
-    "aiHint": "science activities autism"
-  },
-  {
     "id": "58",
     "title": "Painel de Lateralidade",
     "category": "Novidades",

@@ -9,13 +9,13 @@ export const Footer: React.FC = () => {
           <div className="flex items-center gap-3 text-center md:text-left">
             <img
               src="https://i.imgur.com/29Kp6BM.png"
-              alt="Gêniozinho em Ação Logo"
+              alt="Geniecito en Acción Logo"
               className="w-10 h-10 object-contain mx-auto md:mx-0"
             />
             <div>
-              <p className="font-bold text-foreground text-sm">Gêniozinho em Ação</p>
+              <p className="font-bold text-foreground text-sm">Geniecito en Acción</p>
               <p className="text-xs text-muted-foreground">
-                Um mundo onde brincar ensina e aprender encanta!
+                ¡Un mundo donde jugar enseña y aprender encanta!
               </p>
             </div>
           </div>
@@ -27,14 +27,14 @@ export const Footer: React.FC = () => {
             </div>
             <div className="flex items-center gap-1.5 text-blue-700 bg-blue-50 border border-blue-200 px-2.5 py-1 rounded-full font-medium">
               <Lock className="w-3.5 h-3.5" />
-              <span>Acesso Vitalício Garantido</span>
+              <span>Acceso Vitalicio Garantizado</span>
             </div>
           </div>
         </div>
 
         <div className="text-center text-xs text-muted-foreground/80 space-y-1">
-          <p>© {new Date().getFullYear()} Gêniozinho em Ação. Todos os direitos reservados.</p>
-          <p>Portal exclusivo para membros. Proibida a redistribuição ou revenda dos materiais sem autorização.</p>
+          <p>© {new Date().getFullYear()} Geniecito en Acción. Todos los derechos reservados.</p>
+          <p>Portal exclusivo para miembros. Prohibida la redistribución o reventa de los materiales sin autorización.</p>
         </div>
       </div>
     </footer>

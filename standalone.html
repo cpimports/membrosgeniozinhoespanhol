@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/x-icon" href="public/favicon.ico" />
-  <title>Gêniozinho em Ação - Membro VIP</title>
-  <meta name="description" content="Portal Exclusivo de Materiais Educativos - Uma plataforma divertida de atividades infantis." />
+  <title>Geniecito en Acción - Miembro VIP</title>
+  <meta name="description" content="Portal Exclusivo de Materiales Educativos - Una plataforma divertida de actividades infantiles." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
@@ -51,13 +51,6 @@
       margin: 0;
       padding: 0;
     }
-    .custom-scroll::-webkit-scrollbar {
-      width: 6px;
-    }
-    .custom-scroll::-webkit-scrollbar-thumb {
-      background-color: rgba(0,0,0,0.2);
-      border-radius: 4px;
-    }
   </style>
 </head>
 <body class="font-body antialiased">
@@ -72,191 +65,130 @@
               <div class="flex items-center gap-3">
                 <img
                   src="https://i.imgur.com/29Kp6BM.png"
-                  alt="Gêniozinho em Ação Logo"
+                  alt="Geniecito en Acción Logo"
                   class="w-10 h-10 object-contain"
                 />
                 <div>
                   <div class="flex items-center gap-2">
-                    <span class="font-bold text-lg text-primary tracking-tight">Gêniozinho em Ação</span>
+                    <span class="font-bold text-lg text-primary tracking-tight">Geniecito en Acción</span>
                     <div class="rounded-full border transition-colors bg-amber-100 text-amber-800 border-amber-300 text-xs font-semibold px-2 py-0.5 flex items-center gap-1">
                       <i data-lucide="sparkles" class="w-3 h-3 text-amber-600"></i>
-                      Membro VIP
+                      Miembro VIP
                     </div>
                   </div>
-                  <p class="text-xs text-muted-foreground hidden sm:block">Portal Exclusivo de Materiais Educativos</p>
+                  <p class="text-xs text-muted-foreground hidden sm:block">Portal Exclusivo de Materiales Educativos</p>
                 </div>
               </div>
             </div>
           </header>
 
           <!-- HERO -->
-          <div class="text-center space-y-3 pt-2">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
+          <div class="text-center space-y-4 pt-2">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-semibold">
               <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
-              <span>Área Exclusiva para Membros e Educadores</span>
+              <span>Área Exclusiva para Miembros y Educadores</span>
             </div>
-            <h1 class="text-3xl sm:text-4xl font-extrabold text-primary tracking-tight">
-              Seja bem-vindo(a) ao Gêniozinho em Ação!
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-primary tracking-tight">
+              ¡Te damos la bienvenida a Geniecito en Acción!
             </h1>
             <p class="text-sm sm:text-base text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              As atividades estão <strong>organizadas e separadas por categorias</strong> para facilitar sua rotina pedagógica, e dentro das pastas do Google Drive você tem acesso a <strong>+1.500 atividades completas</strong> prontas para imprimir!
+              Las actividades están organizadas y separadas por categorías para facilitar tu rutina pedagógica.
+              Haz clic en <strong>Acceder</strong> en cada una de las carpetas abajo para ver y descargar tus materiales.
             </p>
-          </div>
 
-
-
-          <!-- CATALOG SECTION -->
-          <div class="space-y-6">
-            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-              <div class="flex items-center gap-2">
-                <div class="p-2 bg-primary/10 text-primary rounded-xl">
-                  <i data-lucide="book-open" class="w-5 h-5 text-primary"></i>
-                </div>
-                <div>
-                  <h2 class="text-xl sm:text-2xl font-extrabold text-foreground tracking-tight">
-                    Biblioteca de Atividades para Imprimir
-                  </h2>
-                  <p class="text-xs sm:text-sm text-muted-foreground">
-                    Selecione uma categoria abaixo ou busque pelo nome da atividade:
-                  </p>
-                </div>
-              </div>
-
-              <!-- Search Bar -->
-              <div class="w-full md:w-80 relative">
-                <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground"></i>
-                <input
-                  type="text"
-                  id="searchInput"
-                  placeholder="Buscar atividade por nome..."
-                  class="w-full pl-9 pr-9 py-2 rounded-xl text-xs sm:text-sm border border-border bg-card shadow-xs focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary transition-all"
-                />
-                <button
-                  type="button"
-                  id="clearSearch"
-                  class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground"
-                >
-                  <i data-lucide="x" class="w-4 h-4"></i>
-                </button>
-              </div>
-            </div>
-
-            <!-- Category Pills -->
-            <div id="categoryContainer" class="flex flex-wrap gap-2 pt-1">
-              <!-- Dynamically populated -->
-            </div>
-
-            <!-- Grid of Activities -->
-            <div class="pt-2">
-              <div id="materialsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-                <!-- Dynamically populated -->
-              </div>
-              <div id="emptyState" class="hidden text-center py-12 px-4 border border-dashed rounded-xl bg-muted/20 space-y-3">
-                <div class="p-3 bg-muted rounded-full w-fit mx-auto text-muted-foreground">
-                  <i data-lucide="search-x" class="w-6 h-6"></i>
-                </div>
-                <h3 class="text-base font-bold text-foreground">Nenhuma atividade encontrada</h3>
-                <p id="emptyText" class="text-xs sm:text-sm text-muted-foreground max-w-md mx-auto"></p>
-                <button
-                  type="button"
-                  id="resetFilterBtn"
-                  class="px-4 py-2 text-xs font-semibold rounded-lg border border-border hover:bg-muted text-foreground transition-colors cursor-pointer"
-                >
-                  Ver todas as atividades
-                </button>
-              </div>
-            </div>
-
-            <!-- Drive Folder Banner -->
-            <div class="mt-8 pt-6 border-t border-border/50 flex flex-col items-center text-center gap-3">
-              <h3 class="text-sm font-bold text-foreground">Prefere acessar todos os materiais de uma só vez?</h3>
-              <p class="text-xs text-muted-foreground max-w-lg mb-1">
-                Você pode entrar diretamente na nossa pasta raiz do Google Drive e explorar todas as +1.500 atividades organizadas em um só lugar.
-              </p>
-              <a
-                href="https://drive.google.com/drive/u/2/folders/1gJc4ZMGqTSQuF9GMj4zc-gSaoUgFhVbp"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-full sm:w-auto h-12 px-6 sm:px-8 text-sm font-extrabold shadow-md transition-transform hover:-translate-y-0.5 rounded-xl bg-primary hover:bg-primary/90 text-primary-foreground flex items-center justify-center gap-2"
-              >
-                <i data-lucide="folder-down" class="w-5 h-5 mr-2"></i>
-                <span>ACESSAR PASTA GERAL NO DRIVE</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- EXTRA ACTIVITIES SECTION -->
-          <div
-            id="atividades-extras-section"
-            class="shadow-lg border-2 border-amber-300/70 bg-gradient-to-b from-amber-50/40 via-white to-amber-50/20 rounded-2xl overflow-hidden"
-          >
-            <div class="p-5 sm:p-6 pb-2">
-              <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-                <div class="flex items-center gap-3">
-                  <div class="p-2.5 bg-amber-400 text-amber-950 rounded-xl shrink-0">
-                    <i data-lucide="gift" class="h-6 w-6"></i>
+            <!-- Destaque de +1.541 actividades en PDF -->
+            <div class="max-w-xl mx-auto pt-2">
+              <div class="bg-gradient-to-r from-primary/10 via-amber-50 to-primary/10 border border-primary/25 rounded-2xl p-4 sm:p-5 flex items-center justify-center text-center shadow-xs">
+                <div class="flex flex-col sm:flex-row items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-xl bg-primary text-primary-foreground flex items-center justify-center shrink-0 shadow-xs">
+                    <i data-lucide="file-text" class="w-6 h-6"></i>
                   </div>
-                  <div>
-                    <div class="flex items-center gap-2 flex-wrap">
-                      <h2 class="text-2xl sm:text-3xl font-extrabold text-amber-900">
-                        Materiais Extras & Coleções Especiais
-                      </h2>
-                      <span class="bg-amber-500 text-white font-bold text-xs px-2.5 py-0.5 rounded-full">
-                        Desconto VIP de Membro
-                      </span>
+                  <div class="text-center sm:text-left">
+                    <div class="flex items-center justify-center sm:justify-start gap-2">
+                      <span class="text-2xl sm:text-3xl font-black text-primary tracking-tight">+1.541</span>
+                      <span class="px-2.5 py-0.5 rounded-full bg-primary/15 text-primary text-xs font-bold uppercase tracking-wider">Actividades en PDF</span>
                     </div>
-                    <p class="text-xs sm:text-sm text-muted-foreground mt-1">
-                      Recursos lúdicos selecionados para transformar suas aulas e atendimentos terapêuticos.
+                    <p class="text-xs sm:text-sm text-muted-foreground mt-0.5">
+                      En total, el portal contiene <strong>más de 1.541 actividades organizadas en PDF</strong> listas para imprimir.
                     </p>
                   </div>
                 </div>
               </div>
             </div>
-
-            <div class="p-5 sm:p-6 pt-4">
-              <div id="extrasGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Dynamically populated -->
-              </div>
-            </div>
           </div>
+
+          <!-- TUS MATERIALES -->
+          <section class="space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <div class="p-2 bg-primary/10 text-primary rounded-xl">
+                  <i data-lucide="folder-heart" class="w-5 h-5 text-primary"></i>
+                </div>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-foreground tracking-tight">
+                  Tus Materiales
+                </h2>
+              </div>
+              <span class="text-xs sm:text-sm font-semibold text-muted-foreground">
+                +1.541 actividades organizadas en PDF
+              </span>
+            </div>
+
+            <!-- Responsive Grid: 3 cols desktop, 2 cols tablet, 1 col mobile -->
+            <div id="tusMaterialesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6"></div>
+          </section>
+
+          <!-- BONOS EXCLUSIVOS (4 Cards) -->
+          <section class="space-y-4 pt-2">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <div class="p-2 bg-amber-500/10 text-amber-600 rounded-xl">
+                  <i data-lucide="gift" class="w-5 h-5 text-amber-500"></i>
+                </div>
+                <div>
+                  <h2 class="text-xl sm:text-2xl font-extrabold text-foreground tracking-tight">
+                    Bonos Exclusivos
+                  </h2>
+                </div>
+              </div>
+              <span class="text-xs sm:text-sm font-semibold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full w-fit">
+                🎁 4 Recursos de Regalo Incluidos
+              </span>
+            </div>
+
+            <!-- Responsive Grid: 4 cols desktop, 2 cols tablet, 1 col mobile -->
+            <div id="bonosGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5"></div>
+          </section>
 
           <!-- FAQ SECTION -->
           <div class="border border-border bg-card shadow-xs rounded-2xl overflow-hidden">
             <div class="p-5 sm:p-6 pb-2">
               <div class="flex items-center gap-2.5">
                 <div class="p-2 bg-primary/10 text-primary rounded-lg">
-                  <i data-lucide="circle-help" class="w-5 h-5 text-primary"></i>
+                  <i data-lucide="help-circle" class="w-5 h-5 text-primary"></i>
                 </div>
                 <div>
-                  <h2 class="text-xl font-bold text-primary">
-                    Perguntas Frequentes & Central de Ajuda
-                  </h2>
-                  <p class="text-xs sm:text-sm text-muted-foreground mt-0.5">
-                    Tire suas dúvidas sobre impressão, montagem e acesso aos materiais.
-                  </p>
+                  <h2 class="text-xl font-bold text-primary">Preguntas Frecuentes & Centro de Ayuda</h2>
+                  <p class="text-xs sm:text-sm text-muted-foreground mt-0.5">Resuelve tus dudas sobre impresión, montaje y acceso a los materiales.</p>
                 </div>
               </div>
             </div>
 
             <div class="p-5 sm:p-6 pt-2 space-y-4">
-              <div id="faqAccordion" class="divide-y divide-border/60">
-                <!-- Dynamically populated -->
-              </div>
+              <div id="faqAccordion" class="divide-y divide-border/60"></div>
 
-              <div class="pt-4 border-t border-border/50 flex flex-col sm:flex-row items-center justify-between gap-4">
-                <p class="text-xs text-muted-foreground text-center sm:text-left">
-                  Ainda tem dúvidas ou precisa de ajuda com seu acesso?
-                </p>
+              <div class="mt-6 p-4 rounded-xl bg-muted/40 border border-border/80 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="space-y-0.5 text-center sm:text-left">
+                  <p class="font-bold text-foreground text-sm">¿Aún tienes dudas o necesitas ayuda con tu acceso?</p>
+                  <p class="text-xs text-muted-foreground">Nuestro soporte pedagógico está disponible para ayudarte.</p>
+                </div>
                 <a
-                  href="https://wa.me/5514998411853"
+                  href="https://wa.me/5514998411853?text=Hola,%20necesito%20ayuda%20con%20el%20portal%20Geniecito%20en%20Acci%C3%B3n"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs bg-[#25D366] hover:bg-[#20ba59] text-white shadow-sm hover:shadow-md transition-all hover:scale-102"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm bg-emerald-600 hover:bg-emerald-700 text-white shadow-xs transition-colors cursor-pointer"
                 >
-                  <svg class="w-4 h-4 fill-white" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52s-.67-.16-.917-2.207c-.247-.602-.494-.56-.669-.568-.175-.008-.371-.01-.57-.01s-.52.074-.792.372c-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.203 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 7.234 3.143 2.112 2.112 3.141 4.595 3.14 7.237 0 5.452-4.436 9.887-9.887 9.887" />
-                  </svg>
-                  <span>Falar no Suporte via WhatsApp</span>
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  <span>Hablar con Soporte</span>
                 </a>
               </div>
             </div>
@@ -269,12 +201,12 @@
                 <div class="flex items-center gap-3 text-center md:text-left">
                   <img
                     src="https://i.imgur.com/29Kp6BM.png"
-                    alt="Gêniozinho em Ação Logo"
+                    alt="Geniecito en Acción Logo"
                     class="w-10 h-10 object-contain mx-auto md:mx-0"
                   />
                   <div>
-                    <p class="font-bold text-foreground text-sm">Gêniozinho em Ação</p>
-                    <p class="text-xs text-muted-foreground">Um mundo onde brincar ensina e aprender encanta!</p>
+                    <p class="font-bold text-foreground text-sm">Geniecito en Acción</p>
+                    <p class="text-xs text-muted-foreground">¡Un mundo donde jugar enseña y aprender encanta!</p>
                   </div>
                 </div>
 
@@ -285,14 +217,14 @@
                   </div>
                   <div class="flex items-center gap-1.5 text-blue-700 bg-blue-50 border border-blue-200 px-2.5 py-1 rounded-full font-medium">
                     <i data-lucide="lock" class="w-3.5 h-3.5"></i>
-                    <span>Acesso Vitalício Garantido</span>
+                    <span>Acceso Vitalicio Garantizado</span>
                   </div>
                 </div>
               </div>
 
               <div class="text-center text-xs text-muted-foreground/80 space-y-1">
-                <p>© 2026 Gêniozinho em Ação. Todos os direitos reservados.</p>
-                <p>Portal exclusivo para membros. Proibida a redistribuição ou revenda dos materiais sem autorização.</p>
+                <p>© 2026 Geniecito en Acción. Todos los derechos reservados.</p>
+                <p>Portal exclusivo para miembros. Prohibida la redistribución o reventa de los materiales sin autorización.</p>
               </div>
             </div>
           </footer>
@@ -302,265 +234,223 @@
     </main>
   </div>
 
-  <!-- MODAL -->
-  <div id="modalOverlay" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs">
-    <div id="modalBackdrop" class="fixed inset-0"></div>
-    <div class="relative w-full max-w-2xl bg-card border border-border rounded-2xl shadow-2xl overflow-hidden z-10">
-      <div class="p-5 pb-3 border-b border-border bg-muted/20 relative">
-        <button
-          type="button"
-          id="modalCloseBtn"
-          class="absolute top-4 right-4 p-1.5 rounded-full hover:bg-muted text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
-        >
-          <i data-lucide="x" class="w-5 h-5"></i>
-        </button>
-        <div class="flex items-center gap-2 mb-2">
-          <span id="modalCategory" class="bg-primary/10 text-primary font-bold text-xs px-2.5 py-0.5 rounded-full"></span>
-          <span class="text-xs text-muted-foreground border border-border px-2 py-0.5 rounded-full">Arquivo Digital em PDF</span>
-        </div>
-        <h2 id="modalTitle" class="text-xl sm:text-2xl font-bold text-foreground pr-8"></h2>
-        <p class="text-xs sm:text-sm text-muted-foreground mt-1">Material exclusivo pronto para imprimir em folha A4.</p>
-      </div>
-
-      <div class="p-5 space-y-4 max-h-[65vh] overflow-y-auto">
-        <div class="relative aspect-video rounded-xl overflow-hidden bg-muted border border-border/80">
-          <img id="modalImage" src="" alt="" class="w-full h-full object-cover" />
-        </div>
-
-        <div class="space-y-2 text-xs sm:text-sm text-foreground bg-muted/30 p-4 rounded-xl border border-border/50">
-          <div class="flex items-center gap-2">
-            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
-            <span>Formato PDF pronto em alta resolução (300 DPI)</span>
-          </div>
-          <div class="flex items-center gap-2">
-            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
-            <span>Padronizado para folha sulfite A4 (pronto para imprimir)</span>
-          </div>
-          <div class="flex items-center gap-2">
-            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
-            <span>Acesso imediato e download ilimitado pelo Google Drive</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="p-4 border-t border-border bg-muted/10 flex items-center justify-end gap-3">
-        <button
-          type="button"
-          id="modalCloseBottomBtn"
-          class="px-4 py-2 text-xs font-semibold rounded-lg border border-border hover:bg-muted text-foreground transition-colors cursor-pointer"
-        >
-          Fechar
-        </button>
-        <a
-          id="modalDriveLink"
-          href="#"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center gap-2 px-5 py-2 rounded-lg bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-xs shadow-md transition-all hover:scale-102"
-        >
-          <i data-lucide="folder-down" class="w-4 h-4"></i>
-          <span>Abrir no Google Drive</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
   <script>
-    const materials = [{"id":"59","title":"Actividades de ciencias para niños con autismo","category":"Novidades","thumbnailUrl":"public/cards/id59-actividades-de-ciencias.jpg","pdfUrl":"https://drive.google.com/drive/u/2/folders/12A4UDyNxW7r2E_sz3s7U8Eig4Tpeqywn","isFavorite":false,"aiHint":"science activities autism"},{"id":"58","title":"Painel de Lateralidade","category":"Novidades","thumbnailUrl":"https://i.imgur.com/WR1RFHQ.jpeg","pdfUrl":"https://drive.google.com/drive/u/2/folders/1vZADsjhE9rYrAOFVBObIBWgN9nJOaGZx","isFavorite":false,"aiHint":"laterality panel"},{"id":"57","title":"Tabuleiro das bolinhas","category":"Novidades","thumbnailUrl":"https://i.imgur.com/jJYpAKo.jpeg","pdfUrl":"https://drive.google.com/drive/u/2/folders/12roX9g6KWe7pK2hmWXaXIm4lk3KkTVgp","isFavorite":false,"aiHint":"ball board game"},{"id":"55","title":"+1000 moldes de EVA","category":"Novidades","thumbnailUrl":"https://i.imgur.com/HCOg2Af.png","pdfUrl":"https://drive.google.com/drive/u/1/folders/1iPJkg4WXNDPKxM0XfvJDmem-7o--wXUu?hl=pt_BR","isFavorite":false,"aiHint":"eva craft molds"},{"id":"56","title":"Kit medalhas de incentivo","category":"Novidades","thumbnailUrl":"https://i.imgur.com/QKYazo1.png","pdfUrl":"https://drive.google.com/drive/u/1/folders/1p8UFbydJ5H2DipJ5N1wcrGq-d6OYruje?hl=pt_BR","isFavorite":false,"aiHint":"kids incentive medals"},{"id":"1","title":"Sabe leer el autismo","category":"Alfabetização","thumbnailUrl":"public/cards/id01-sabe-leer-autismo.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/14qQNTkDYdEyBaJEROknqnEt0Imkg4XXr","isFavorite":true,"aiHint":"child drawing"},{"id":"2","title":"No sabe leer autismo","category":"Alfabetização","thumbnailUrl":"public/cards/id02-no-sabe-leer-autismo.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/1b-b9IpMcNdMqDWxktQlw_As4C1gUf1V1","isFavorite":false,"aiHint":"child pointing"},{"id":"18","title":"¿Vamos a escribir?","category":"Alfabetização","thumbnailUrl":"public/cards/id18-vamos-a-escribir.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/1QpAQ6faz1eWcW2ue4e2k6f8Eeeq-iN2S","isFavorite":false,"aiHint":"writing practice"},{"id":"19","title":"Uno de la lectura","category":"Alfabetização","thumbnailUrl":"public/cards/id19-uno-de-la-lectura.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/1rQniGYnUN_sT9bq57wcGFiUE9yw79BWw","isFavorite":false,"aiHint":"reading game"},{"id":"26","title":"Analizando el nombre propio","category":"Alfabetização","thumbnailUrl":"public/cards/id26-nombre-propio.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/1KnZLIrj5lVWCFzidzwKz3icIYkRObHLi","isFavorite":false,"aiHint":"name writing"},{"id":"8","title":"Cuaderno de práctica de la letra cursiva","category":"Alfabetização","thumbnailUrl":"public/cards/id08-letra-cursiva.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/1MQJbnDiYW1w0SjrzGRYokFDwRT_DAWnU","isFavorite":true,"aiHint":"tracing lines"},{"id":"34","title":"Actividades de alfabetización - Sílabas","category":"Alfabetização","thumbnailUrl":"public/cards/id34-silabas.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/1nkPv-pmbEC2QHDxEPl155-Pq34ex2Dkj","isFavorite":false,"aiHint":"writing syllables"},{"id":"33","title":"Escritura divertida","category":"Alfabetização","thumbnailUrl":"public/cards/id33-escritura-divertida.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/1MRdHra0aDU04PwIfQygjmxb1XrF1dooR","isFavorite":false,"aiHint":"creative writing"},{"id":"32","title":"Kit fluidez lectora","category":"Alfabetização","thumbnailUrl":"public/cards/id32-kit-fluidez-lectora.jpg","pdfUrl":"https://drive.google.com/drive/u/2/folders/1hbv7gmSDPlYdAJvg65ucvpQ7SHIfaioh","isFavorite":false,"aiHint":"reading fluency"},{"id":"17","title":"Vocales Fónicas","category":"Alfabetização","thumbnailUrl":"public/cards/id17-vocales-fonicas.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/1Ylq98saTlody6Rse-rK67j0bh-caLR8T","isFavorite":false,"aiHint":"vowels phonics"},{"id":"29","title":"Lectura e interpretación","category":"Alfabetização","thumbnailUrl":"public/cards/id29-lectura-e-interpretacion.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/1mlpZtbw-bMmobRePp4ZTRavW74uZnMj3","isFavorite":false,"aiHint":"text interpretation"},{"id":"25","title":"¿Qué hora es?","category":"Alfabetização","thumbnailUrl":"public/cards/id25-que-hora-es.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/1inGZVdf16B4G0VgnjyPUy4j2PAoEMUVD","isFavorite":false,"aiHint":"telling time"},{"id":"31","title":"Historias","category":"Alfabetização","thumbnailUrl":"public/cards/id31-historias.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/1uqwk0ZTh5Xe9g8fLWpeCSfKP7nGir1_d","isFavorite":false,"aiHint":"story time"},{"id":"36","title":"Ordena las letras","category":"Alfabetização","thumbnailUrl":"public/cards/id36-ordena-las-letras.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/155ka2G-Z5Qn5-0kawPdKHOB7dJZ62ZOI","isFavorite":false,"aiHint":"unscramble letters"},{"id":"50","title":"El alfabeto de las boquitas","category":"Alfabetização","thumbnailUrl":"public/cards/id50-alfabeto-de-las-boquitas.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/12JHT9ez2-C56hdZLHnx5ygMu7VIylJv7","isFavorite":false,"aiHint":"mouth alphabet"},{"id":"3","title":"Números","category":"Números","thumbnailUrl":"https://i.imgur.com/bYZblCi.jpeg","pdfUrl":"https://drive.google.com/drive/u/4/folders/1l1pZ7p6-RZQoS4ozo8OwH88-T5EeF7Jo","isFavorite":false,"aiHint":"cutting shapes"},{"id":"5","title":"Figuras Geométricas","category":"Números","thumbnailUrl":"public/cards/id05-figuras-geometricas.jpg","pdfUrl":"https://drive.google.com/drive/u/4/folders/1kWWJU3fIVzuuXNgk9hx4UKhBUup-LBwq","isFavorite":false,"aiHint":"geometric shapes"},{"id":"12","title":"Matemática","category":"Números","thumbnailUrl":"https://i.imgur.com/pv3u289.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/18l9N86Y26RChn8M16RNZe0F6npa4yWjW","isFavorite":false,"aiHint":"math"},{"id":"20","title":"Sorvetinho das contagens","category":"Números","thumbnailUrl":"https://i.imgur.com/6rxsUJ2.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1i7mQLhtEMd-HkrU7helv9tODZjpBU-dx","isFavorite":false,"aiHint":"counting game"},{"id":"38","title":"Dominó dos números","category":"Números","thumbnailUrl":"https://i.imgur.com/9Y4bFSe.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1Tj9eBlp1l53k4E0zL5QPOiuTCr5-zi-3","isFavorite":false,"aiHint":"number dominoes"},{"id":"42","title":"Somando com os dedinhos","category":"Números","thumbnailUrl":"https://i.imgur.com/2Pu9SEt.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1JopL1v99qFiXKOacsu0hMNs__vqSMjRT","isFavorite":false,"aiHint":"finger counting"},{"id":"11","title":"Cores","category":"Números","thumbnailUrl":"https://i.imgur.com/WI1Sjgj.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1mqrM_wj2xlgUAPRgWyUrw36WFT7yXebl","isFavorite":false,"aiHint":"colors"},{"id":"54","title":"Pareamento Visual e Coordenação Motora – Guarda-Chuvas Coloridos","category":"Atividades sensoriais","thumbnailUrl":"https://i.imgur.com/Y8Tg4ns.png","pdfUrl":"https://drive.google.com/drive/u/3/folders/1ZlfFJXHrBLBbhoFFI2Eyxfuo1EyCVmN_","isFavorite":false,"aiHint":"visual pairing"},{"id":"53","title":"Coordenação Ritmada","category":"Atividades sensoriais","thumbnailUrl":"https://i.imgur.com/oRWVIpu.png","pdfUrl":"https://drive.google.com/drive/u/3/folders/1Parc_g0dzE9iDRWmaMa7aAoxgbe2VLun","isFavorite":false,"aiHint":"rhythmic coordination"},{"id":"7","title":"Coordenação Motora","category":"Atividades sensoriais","thumbnailUrl":"https://i.imgur.com/419fs74.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1Aoe90oiFQ0f8jpowYh0DR_S_olmf0dRQ","isFavorite":false,"aiHint":"motor skills"},{"id":"10","title":"Atividades Sensoriais - Volume 1","category":"Atividades sensoriais","thumbnailUrl":"https://i.imgur.com/KRm2MX1.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1oBgVLL4c6oUOSXPT3m3Vm_Oxv1v5opIi","isFavorite":false,"aiHint":"sensory activities"},{"id":"23","title":"Recorte e cole","category":"Atividades sensoriais","thumbnailUrl":"https://i.imgur.com/vDYHc73.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1tDGfVvxSARJHm7ZK23lXmE8LR57CETvC","isFavorite":false,"aiHint":"cut paste"},{"id":"30","title":"Imitando os animais","category":"Atividades sensoriais","thumbnailUrl":"https://i.imgur.com/pj02GHT.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/18G0TKYXblMC6F7XZwsojKlApx8dVuVPx","isFavorite":false,"aiHint":"animal imitation"},{"id":"46","title":"Atividades Sensoriais - Volume 2","category":"Atividades sensoriais","thumbnailUrl":"https://i.imgur.com/ErTB6MF.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1tkNga3m9HaF-OTRa9qaleM1Agb3xSulT","isFavorite":false,"aiHint":"sensory play"},{"id":"48","title":"Alinhavos","category":"Atividades sensoriais","thumbnailUrl":"https://i.imgur.com/vvB2ZPB.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1vgV_nc1pQ7VJiAGYlcqyeWh0qs5CXQLZ","isFavorite":false,"aiHint":"lacing cards"},{"id":"15","title":"Inglês","category":"Ensino Completo","thumbnailUrl":"https://i.imgur.com/nvIxMfQ.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1oRZLigZYIPQPKAQZWFWGSotcmF9_q9Nn","isFavorite":false,"aiHint":"learning english"},{"id":"4","title":"Os 5 Sentidos","category":"Ensino Completo","thumbnailUrl":"https://i.imgur.com/oRjjmWE.jpeg","pdfUrl":"https://drive.google.com/drive/u/4/folders/13MoFL5zqccABp1IsXaOm8LVk8N47e_Y_","isFavorite":true,"aiHint":"five senses"},{"id":"6","title":"Dia da Árvore","category":"Ensino Completo","thumbnailUrl":"https://i.imgur.com/O4bMEIn.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1O4K0z-tNU87n8VfZL0iZ5OulwiLf4Ovr","isFavorite":false,"aiHint":"tree day"},{"id":"13","title":"Ciências","category":"Ensino Completo","thumbnailUrl":"https://i.imgur.com/ADDRu1R.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1a1TsO_sVxfOaf6jwCr_ZBk6_tgS8j5Nm","isFavorite":false,"aiHint":"science experiment"},{"id":"14","title":"Geografia","category":"Ensino Completo","thumbnailUrl":"https://i.imgur.com/1PxTzcr.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1z6yTCx64YU0hapMAlvde3pjAXgKZ5dx4","isFavorite":false,"aiHint":"world map"},{"id":"16","title":"Todas as disciplinas - 2ºano","category":"Ensino Completo","thumbnailUrl":"https://i.imgur.com/t533RG8.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/16BakFM09KQ4E-qaJcqmU-bmuuKxNyjpy","isFavorite":false,"aiHint":"school subjects"},{"id":"47","title":"Atividades de sequencias","category":"Ensino Completo","thumbnailUrl":"https://i.imgur.com/OIab9X8.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1shbn3wR01vXU4e0H4HQFPg4tQxUBll7P","isFavorite":false,"aiHint":"sequence activity"},{"id":"49","title":"Alimentação saudável","category":"Ensino Completo","thumbnailUrl":"https://i.imgur.com/f6a2O8C.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1QIbcck6E2wMimvx4Hw0ePgTAl56XCCxJ","isFavorite":false,"aiHint":"healthy food"},{"id":"51","title":"+720 Atividades Escolares para Pré escola 1°, 2°, 3°, 4° e 5º ano","category":"Ensino Completo","thumbnailUrl":"https://i.imgur.com/KdeacSh.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1o55DGXm-3xeEYEDwlxZdGR-nshFX2Con","isFavorite":false,"aiHint":"school activities"},{"id":"52","title":"+300 Atividades Bíblicas Infantil","category":"Ensino Completo","thumbnailUrl":"https://i.imgur.com/MOk7GL4.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1LG6I5KHaBrWvlhMb8IL3em8sP1mZfJNC","isFavorite":false,"aiHint":"bible activities"},{"id":"60","title":"Semáforo da Alimentação","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/ucQ9wJh.png","pdfUrl":"https://drive.google.com/drive/u/2/folders/1nI2TFOeWvT73iay8MPMUCB9B6o3XFSMB","isFavorite":false,"aiHint":"food traffic light"},{"id":"40","title":"Dado das frases","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/ymR2MCW.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/18d70i_VnA043TFVy8PIlE16CRBJwAcb9","isFavorite":false,"aiHint":"sentence dice"},{"id":"39","title":"Dado Das Silabas","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/FaCXj4X.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/10ZFRqO09QFDhuTKICnBs3v1RRdUY-mxS","isFavorite":false,"aiHint":"syllable dice"},{"id":"45","title":"Bingo das Palavras","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/RpNv5Du.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1wQoSTPOrUtNUbQqc_FjpKxge4XOBlWr3","isFavorite":false,"aiHint":"word bingo"},{"id":"9","title":"Adivinhe o que é","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/WE6PZF2.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1iMkAFLHQn7c7BvELxofO8Nt4jy6ZwM_z","isFavorite":false,"aiHint":"riddle"},{"id":"21","title":"Rotina","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/A4pLZXf.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1_8SFh8_redUcdLhXXeukbgVbSA0EqYQu","isFavorite":false,"aiHint":"daily routine"},{"id":"22","title":"Roleta das cores","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/RdniAvB.png","pdfUrl":"https://drive.google.com/drive/u/3/folders/1SOXWU9WErST4ujfqDhG_eqnv2KQYnvNy","isFavorite":false,"aiHint":"color wheel"},{"id":"24","title":"Quebra-cabeças","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/hm61zu2.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1GaXxojfmBYf77wPYJIMqeP-2nHyi0GA1","isFavorite":false,"aiHint":"puzzle"},{"id":"27","title":"Jogos para autista","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/n7aD5sE.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/14OlnLT2h3QwUCAD-kP6b-WEW0mvJYRW3","isFavorite":false,"aiHint":"autism games"},{"id":"28","title":"Jogo da memória","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/FBP98VB.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1_F462SgMdKCvZXSBPDd7kUu7biRv7JmA","isFavorite":false,"aiHint":"memory game"},{"id":"35","title":"Emoções","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/3DjF9vp.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1CdeMcf2vTJZBnsZFgdMcBSldhZcEKgCd","isFavorite":false,"aiHint":"feelings chart"},{"id":"37","title":"Dominós","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/G2q2rHr.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1Q629gOLdWL-42ivNpdtaY5xrRjNdd2Vt","isFavorite":false,"aiHint":"dominoes game"},{"id":"43","title":"Cartões de Comunicação","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/6HHIbdS.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1E6ThcEmkZNCOUQmOjzVRTaTCVDBRjNF_","isFavorite":false,"aiHint":"communication cards"},{"id":"44","title":"Bingos","category":"Jogos Educativos","thumbnailUrl":"https://i.imgur.com/94u8Uac.png","pdfUrl":"https://drive.google.com/drive/u/4/folders/1oJTWu62uNDqF_-3k3FsK2EYeLBKzs_75","isFavorite":false,"aiHint":"bingo game"}];
-    const extras = [{"id":"extra-6","title":"Caderno de Pareamento","description":"✨ Um material lúdico que transforma o estudo em diversão!\nA criança recebe peças ilustradas e precisa observar, escolher e colar no lugar certo.\nEnquanto brinca, aprende cores, números, letras, formas e animais, desenvolvendo atenção, memória, concentração e coordenação motora.","category":"Atividade Extra","imageUrl":"https://i.imgur.com/n5HrfDT.jpeg","aiHint":"pairing book","purchaseUrl":"https://pay.cakto.com.br/5zbd3ei_593297"},{"id":"extra-4","title":"Contagem das Batatas","description":"Aprender números nunca foi tão divertido! A criança traça no pontilhado, conta e completa com batatinhas, desenvolvendo coordenação, atenção e noção de quantidade. São 20 números para brincar e aprender de forma leve e prazerosa! 🥔📚","category":"Atividade Extra","imageUrl":"https://i.imgur.com/voNHcmo.png","aiHint":"potato counting","purchaseUrl":"https://pay.cakto.com.br/3ft7kjv_575833","imageClassName":"object-bottom"},{"id":"extra-5","title":"Formando Palavras","description":"Um recurso interativo e superdivertido para estimular a alfabetização! A criança gira as partes do jogo, combina letras e forma 30 palavras diferentes, enquanto desenvolve leitura, escrita, consciência fonológica, atenção e criatividade.","category":"Atividade Extra","imageUrl":"https://i.imgur.com/vUAZWPi.png","aiHint":"word formation","purchaseUrl":"https://pay.cakto.com.br/ymagtik_575855"},{"id":"extra-1","title":"+150 Atividades Sensoriais - Foco e calma","description":"Coleção exclusiva com +150 atividades sensoriais prontas para imprimir! Jogos, texturas e dinâmicas que ajudam no foco, coordenação motora e autorregulação. Perfeito para manter a criança engajada e diminuir crises em sala de aula.","category":"Atividade Extra","imageUrl":"https://i.imgur.com/pupaV5i.png","aiHint":"sensory activities calming","purchaseUrl":"https://pay.cakto.com.br/wi7akcn_468660"},{"id":"extra-2","title":"Cartões de Comunicação Visual (PECS)","description":"Facilite a comunicação do aluno com +200 cartões ilustrados prontos para imprimir! Ideal para professores de autistas não-verbais ou com dificuldade de fala. Use os cartões para pedir, expressar sentimentos e organizar a rotina sem estresse.","category":"Atividade Extra","imageUrl":"https://i.imgur.com/9AfE7fB.png","aiHint":"communication cards pecs","purchaseUrl":"https://pay.cakto.com.br/g3ufukf_468676"},{"id":"extra-3","title":"Caderno Fonológico - Fala, Leitura e Atenção","description":"Exercícios simples e eficazes para estimular a fala, leitura e reconhecimento de sons. Perfeito para crianças com autismo ou atraso na fala.","category":"Atividade Extra","imageUrl":"https://i.imgur.com/83CCFQE.png","aiHint":"phonological awareness workbook","purchaseUrl":"https://pay.cakto.com.br/3cuq9mw_538271"}];
-    const faqs = [{"id":"item-1","question":"Como faço para baixar e abrir os materiais?","answer":"Basta clicar no botão 'Abrir Drive' em qualquer card ou no botão 'Pasta Geral Drive' no topo da página. Os arquivos estão organizados em pastas no Google Drive em formato PDF, prontos para download e impressão em qualquer computador, celular ou tablet."},{"id":"item-2","question":"Qual o melhor papel e configuração para impressão?","answer":"Para atividades de traçado, pintura e escrita, recomendamos papel sulfite A4 comum (75g ou 90g). Para tabuleiros, jogos de pareamento e cartões de rotina, sugerimos papel de maior gramatura (Offset 180g ou Papel Fotográfico Fosco 180g) para proporcionar maior firmeza nas mãozinhas."},{"id":"item-3","question":"Como montar os jogos com velcro para durar anos?","answer":"Você pode plastificar as folhas impressas com Polaseal (laminadora) ou aplicar papel contact transparente frente e verso. Em seguida, recorte as peças móveis e cole pedacinhos de velcro adesivo tipo moeda (redondo). Assim, o material fica 100% reutilizável e muito prazeroso para a criança!"},{"id":"item-4","question":"Os materiais são adaptados para crianças atípicas (TEA / TDAH)?","answer":"Sim! Grande parte do acervo (como pareamento visual, cartões de comunicação PECS, rotinas visuais, semáforo dos alimentos e atividades sensoriais) foi desenhado com alto contraste, instruções claras e foco visual para apoiar o desenvolvimento cognitivo e emocional de crianças atípicas."},{"id":"item-5","question":"Como faço para falar com o suporte?","answer":"Nossa equipe está disponível de segunda a sexta-feira para ajudar você com qualquer dúvida de acesso ou download. Basta clicar no botão verde do WhatsApp presente no topo ou no rodapé do portal."}];
-    const categories = [{"id":"alfabetizacao","name":"Alfabetização","icon":"book-open"},{"id":"numeros","name":"Números","icon":"shapes"},{"id":"sensoriais","name":"Atividades sensoriais","icon":"scissors"},{"id":"ensino-completo","name":"Ensino Completo","icon":"package"},{"id":"jogos-educativos","name":"Jogos Educativos","icon":"gamepad-2"},{"id":"novidades","name":"Novidades","icon":"crown"},{"id":"atividades-extras","name":"Atividades Extras","icon":"gift"}];
-
-    let currentCategory = 'all';
-    let searchQuery = '';
-
-    // Render Categories
-    function renderCategories() {
-      const container = document.getElementById('categoryContainer');
-      let html = `
-        <button
-          type="button"
-          onclick="setCategory('all')"
-          class="px-3 py-2 rounded-xl text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center gap-1.5 shadow-xs cursor-pointer ${
-            currentCategory === 'all'
-              ? 'bg-primary text-primary-foreground shadow-md scale-102 ring-2 ring-primary/30'
-              : 'bg-card hover:bg-muted text-muted-foreground hover:text-foreground border border-border/80'
-          }"
-        >
-          <i data-lucide="layout-grid" class="h-3.5 w-3.5 shrink-0"></i>
-          <span>Todos</span>
-          <span class="shrink-0 text-[10px] sm:text-[11px] px-1.5 py-0.2 rounded-full font-semibold ${
-            currentCategory === 'all' ? 'bg-white/20 text-white' : 'bg-muted text-muted-foreground'
-          }">${materials.length}</span>
-        </button>
-      `;
-
-      categories.forEach(cat => {
-        const count = materials.filter(m => m.category === cat.name).length;
-        const isSelected = currentCategory === cat.id;
-
-        if (cat.id === 'atividades-extras') {
-          html += `
-            <button
-              type="button"
-              onclick="scrollToExtras()"
-              class="px-3 py-2 rounded-xl text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center gap-1.5 bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-300 shadow-xs cursor-pointer hover:scale-102"
-            >
-              <i data-lucide="${cat.icon}" class="h-3.5 w-3.5 shrink-0 text-amber-700"></i>
-              <span>${cat.name}</span>
-            </button>
-          `;
-        } else {
-          html += `
-            <button
-              type="button"
-              onclick="setCategory('${cat.id}')"
-              class="px-3 py-2 rounded-xl text-[11px] sm:text-xs font-bold transition-all duration-200 flex items-center gap-1.5 shadow-xs cursor-pointer ${
-                isSelected
-                  ? 'bg-primary text-primary-foreground shadow-md scale-102 ring-2 ring-primary/30'
-                  : 'bg-card hover:bg-muted text-muted-foreground hover:text-foreground border border-border/80'
-              }"
-            >
-              <i data-lucide="${cat.icon}" class="h-3.5 w-3.5 shrink-0"></i>
-              <span>${cat.name}</span>
-              <span class="shrink-0 text-[10px] sm:text-[11px] px-1.5 py-0.2 rounded-full font-semibold ${
-                isSelected ? 'bg-white/20 text-white' : 'bg-muted text-muted-foreground'
-              }">${count}</span>
-            </button>
-          `;
-        }
-      });
-
-      container.innerHTML = html;
-      lucide.createIcons();
-    }
-
-    // Render Materials
-    function renderMaterials() {
-      const grid = document.getElementById('materialsGrid');
-      const emptyState = document.getElementById('emptyState');
-      const emptyText = document.getElementById('emptyText');
-
-      const filtered = materials.filter(item => {
-        let matchesCat = true;
-        if (currentCategory !== 'all') {
-          const cat = categories.find(c => c.id === currentCategory);
-          if (cat) matchesCat = item.category === cat.name;
-        }
-        if (!matchesCat) return false;
-
-        if (!searchQuery.trim()) return true;
-        const q = searchQuery.toLowerCase().trim();
-        return item.title.toLowerCase().includes(q) || item.category.toLowerCase().includes(q);
-      });
-
-      if (filtered.length === 0) {
-        grid.innerHTML = '';
-        emptyState.classList.remove('hidden');
-        emptyText.textContent = `Não encontramos atividades para a busca "${searchQuery}" na categoria selecionada.`;
-        return;
+    // ==========================================
+    // 📂 TUS MATERIALES (Carpetas de Google Drive)
+    // Edita los títulos, enlaces, imágenes y badges directamente aquí:
+    // ==========================================
+    const tusMateriales = [
+      {
+        id: 1,
+        emoji: "📘",
+        title: "Guías para Padres",
+        url: "https://drive.google.com/drive/folders/1WUS35KD8wzl0oPb1l7zK2bb_fmYqr7T_",
+        imageUrl: "public/cards/folder-guias-padres.png",
+        badge: "+70 páginas"
+      },
+      {
+        id: 2,
+        emoji: "🗣️",
+        title: "Lenguaje, Lectura y Escritura",
+        url: "https://drive.google.com/drive/folders/16l4lHPliizoA_KgnLfBNEgu6xgwwLS52",
+        imageUrl: "public/cards/folder-lenguaje-lectura.png",
+        badge: "+350 páginas"
+      },
+      {
+        id: 3,
+        emoji: "🔢",
+        title: "Matemáticas",
+        url: "https://drive.google.com/drive/folders/1uKOGO6B9yuxaOL1yEGHuLHRSI5Xq-gVC",
+        imageUrl: "public/cards/folder-matematicas.png",
+        badge: "+350 páginas"
+      },
+      {
+        id: 4,
+        emoji: "🧠",
+        title: "Atención y Estimulación Cognitiva",
+        url: "https://drive.google.com/drive/folders/1scOuY09-d9fjJVooT4ro1vHrhVrphGl6",
+        imageUrl: "public/cards/folder-atencion-cognitiva.png",
+        badge: "+250 páginas"
+      },
+      {
+        id: 5,
+        emoji: "💛",
+        title: "Rutina, Emociones y Habilidades Sociales",
+        url: "https://drive.google.com/drive/folders/1WnsxSgFZUKJ2uynxzQZiIdu6F1KI8ATt",
+        imageUrl: "public/cards/folder-rutina-emociones.png",
+        badge: "+270 páginas"
+      },
+      {
+        id: 6,
+        emoji: "🎲",
+        title: "Juegos Educativos",
+        url: "https://drive.google.com/drive/folders/1iBHh3AMCOhJZm4EQXROqOvCrovqW9zZt",
+        imageUrl: "public/cards/folder-juegos-educativos.png",
+        badge: "+35 páginas"
       }
+    ];
 
-      emptyState.classList.add('hidden');
-      grid.innerHTML = filtered.map(item => `
-        <div class="flex flex-col overflow-hidden bg-card border border-border/80 shadow-xs hover:shadow-lg hover:border-primary/40 transition-all duration-300 rounded-xl group">
-          <div class="p-0 relative aspect-video bg-muted overflow-hidden">
-            <img
-              src="${item.thumbnailUrl}"
-              alt="Thumbnail de ${item.title}"
-              class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-              loading="lazy"
-            />
-            <div class="absolute top-2 left-2 flex items-center gap-1.5 flex-wrap">
-              <span class="bg-white/95 backdrop-blur-xs text-primary font-semibold text-xs shadow-xs px-2 py-0.5 rounded-md">
-                ${item.category}
-              </span>
+    // ==========================================
+    // 🎁 BONOS EXCLUSIVOS (4 Cards)
+    // Edita los títulos, enlaces, imágenes y badges aquí:
+    // ==========================================
+    const bonos = [
+      {
+        id: 1,
+        emoji: "🧩",
+        badge: "Bono Exclusivo",
+        title: "Cuaderno de Emparejamiento y Atención",
+        url: "https://drive.google.com/",
+        imageUrl: "public/cards/bono-pareamento.jpeg"
+      },
+      {
+        id: 2,
+        emoji: "🌈",
+        badge: "Bono Exclusivo",
+        title: "150 Actividades Sensoriales - Foco y Calma",
+        url: "https://drive.google.com/",
+        imageUrl: "public/cards/bono-sensorial.png"
+      },
+      {
+        id: 3,
+        emoji: "🗣️",
+        badge: "Bono Exclusivo",
+        title: "Tarjetas de Comunicación Visual (PECS)",
+        url: "https://drive.google.com/",
+        imageUrl: "public/cards/bono-pecs.png"
+      },
+      {
+        id: 4,
+        emoji: "📖",
+        badge: "Bono Exclusivo",
+        title: "Cuaderno Fonológico - Habla y Lectura",
+        url: "https://drive.google.com/",
+        imageUrl: "public/cards/bono-fonologico.png"
+      }
+    ];
+
+    function renderTusMateriales() {
+      const container = document.getElementById('tusMaterialesGrid');
+      if (!container) return;
+      container.innerHTML = tusMateriales.map(item => `
+        <div class="bg-card border border-border rounded-2xl overflow-hidden shadow-xs hover:shadow-lg hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between group">
+          <div>
+            <div class="w-full h-48 overflow-hidden relative bg-muted/30">
+              <img
+                src="${item.imageUrl}"
+                alt="${item.title}"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300"
+                onerror="if(this.src.includes('public/')) { this.src = this.src.replace('public/', ''); }"
+                loading="lazy"
+              />
+              <div class="absolute top-3 left-3 w-10 h-10 rounded-xl bg-card/90 backdrop-blur-xs flex items-center justify-center text-xl shadow-xs border border-border/60">
+                <span>${item.emoji}</span>
+              </div>
+              <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-primary text-primary-foreground text-xs font-bold shadow-sm border border-white/20 flex items-center gap-1">
+                <span>${item.badge}</span>
+              </div>
             </div>
-          </div>
-          <div class="p-4 flex-grow flex flex-col justify-between gap-3">
-            <div>
-              <h3 class="text-sm sm:text-base font-bold leading-snug text-foreground group-hover:text-primary transition-colors line-clamp-2">
+            <div class="p-5">
+              <h3 class="text-base sm:text-lg font-bold text-foreground leading-snug">
                 ${item.title}
               </h3>
             </div>
-            <div class="flex items-center gap-2 pt-2 border-t border-border/50">
-              <button
-                type="button"
-                onclick="openModal('${item.id}')"
-                class="flex-1 py-2 px-3 text-xs font-bold rounded-lg border border-border hover:bg-muted text-foreground transition-colors cursor-pointer text-center"
-              >
-                Visualizar
-              </button>
-              <a
-                href="${item.pdfUrl}"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="flex-1 py-2 px-3 text-xs font-bold rounded-lg bg-primary hover:bg-primary/90 text-primary-foreground shadow-xs transition-colors flex items-center justify-center gap-1.5"
-              >
-                <i data-lucide="folder-down" class="w-3.5 h-3.5"></i>
-                <span>Abrir Drive</span>
-              </a>
-            </div>
+          </div>
+          <div class="p-5 pt-0">
+            <a
+              href="${item.url}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full py-2.5 px-4 rounded-xl font-bold text-xs sm:text-sm bg-primary hover:bg-primary/90 text-primary-foreground shadow-xs flex items-center justify-center gap-2 transition-colors cursor-pointer"
+            >
+              <span>Acceder</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
           </div>
         </div>
       `).join('');
-
-      lucide.createIcons();
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
     }
 
-    // Render Extras
-    function renderExtras() {
-      const grid = document.getElementById('extrasGrid');
-      grid.innerHTML = extras.map(item => `
-        <div class="flex flex-col overflow-hidden bg-card border-2 border-amber-200/80 shadow-sm hover:shadow-xl hover:border-amber-400 transition-all duration-300 rounded-xl group relative">
-          <div class="absolute top-2.5 right-2.5 z-10">
-            <div class="bg-amber-500 text-white font-bold text-[11px] shadow-xs px-2 py-0.5 rounded-full flex items-center gap-1">
-              <i data-lucide="sparkles" class="w-3 h-3 fill-white"></i>
-              Preço Especial de Membro
+    function renderBonos() {
+      const container = document.getElementById('bonosGrid');
+      if (!container) return;
+      container.innerHTML = bonos.map(item => `
+        <div class="bg-card border border-amber-200/60 rounded-2xl overflow-hidden shadow-xs hover:shadow-lg hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between group">
+          <div>
+            <div class="w-full h-44 overflow-hidden relative bg-muted/30">
+              <img
+                src="${item.imageUrl}"
+                alt="${item.title}"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300"
+                onerror="if(this.src.includes('public/')) { this.src = this.src.replace('public/', ''); }"
+                loading="lazy"
+              />
+              <div class="absolute top-3 left-3 w-9 h-9 rounded-xl bg-card/90 backdrop-blur-xs flex items-center justify-center text-lg shadow-xs border border-border/60">
+                <span>${item.emoji}</span>
+              </div>
+              <div class="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-amber-500 text-white text-[11px] font-extrabold shadow-sm flex items-center gap-1">
+                <span>${item.badge}</span>
+              </div>
             </div>
-          </div>
-          <div class="p-0 relative aspect-video bg-muted overflow-hidden">
-            <img
-              src="${item.imageUrl}"
-              alt="${item.title}"
-              class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 ${item.imageClassName || ''}"
-              loading="lazy"
-            />
-          </div>
-          <div class="p-4 sm:p-5 flex-grow flex flex-col justify-between gap-3">
-            <div>
-              <span class="bg-amber-100 text-amber-800 text-xs font-semibold px-2 py-0.5 rounded-md inline-block mb-1.5">
-                ${item.category}
-              </span>
-              <h3 class="text-base sm:text-lg font-bold text-foreground leading-snug group-hover:text-amber-800 transition-colors">
+            <div class="p-4 sm:p-5">
+              <h3 class="text-sm sm:text-base font-bold text-foreground leading-snug line-clamp-2">
                 ${item.title}
               </h3>
-              <p class="text-xs sm:text-sm text-muted-foreground mt-2 whitespace-pre-line leading-relaxed">
-                ${item.description}
-              </p>
             </div>
-            <div class="pt-3 border-t border-amber-100">
-              <a
-                href="${item.purchaseUrl}"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-full py-2.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 hover:scale-102"
-              >
-                <i data-lucide="shopping-cart" class="w-4 h-4"></i>
-                <span>Garantir com Desconto VIP</span>
-              </a>
-            </div>
+          </div>
+          <div class="p-4 sm:p-5 pt-0">
+            <a
+              href="${item.url}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full py-2 px-3 rounded-xl font-bold text-xs bg-amber-500 hover:bg-amber-600 text-white shadow-xs flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
+            >
+              <span>Acceder</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
           </div>
         </div>
       `).join('');
-
-      lucide.createIcons();
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
     }
 
-    // Render FAQs
+    const faqs = [
+      {
+        id: "item-1",
+        question: "¿Cómo descargo y abro los materiales?",
+        answer: "Solo haz clic en el botón 'Acceder' en cualquiera de las carpetas de arriba. Los archivos están organizados en Google Drive en formato PDF, listos para descargar e imprimir desde cualquier computadora, teléfono o tableta."
+      },
+      {
+        id: "item-2",
+        question: "¿Cuál es el mejor papel y configuración para imprimir?",
+        answer: "Para actividades de trazo, colorear y escritura, recomendamos papel bond A4 común (75g o 90g). Para tableros y tarjetas, sugerimos papel de mayor gramaje (180g o papel fotográfico mate) para mayor firmeza."
+      },
+      {
+        id: "item-3",
+        question: "¿Cómo plastificar los juegos para que duren años?",
+        answer: "Puedes plastificar las hojas impresas con una laminadora o aplicar papel contact transparente por ambos lados. Luego recorta las piezas y coloca velcro adhesivo redondo para que el material sea 100% reutilizable."
+      },
+      {
+        id: "item-4",
+        question: "¿Los materiales están adaptados para niños con TEA o TDAH?",
+        answer: "¡Sí! Gran parte del material fue diseñado con alto contraste, instrucciones claras y apoyo visual para favorecer el desarrollo cognitivo y emocional de niños con necesidades educativas especiales."
+      },
+      {
+        id: "item-5",
+        question: "¿Cómo me comunico con el soporte?",
+        answer: "Nuestro equipo está disponible de lunes a viernes para ayudarte con cualquier duda de acceso. Solo haz clic en el botón de WhatsApp ubicado en el portal."
+      }
+    ];
+
     function renderFaqs() {
       const acc = document.getElementById('faqAccordion');
-      acc.innerHTML = faqs.map((item, idx) => `
+      if (!acc) return;
+      acc.innerHTML = faqs.map(item => `
         <div class="py-3">
           <button
             type="button"
@@ -576,7 +466,9 @@
         </div>
       `).join('');
 
-      lucide.createIcons();
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
     }
 
     function toggleFaq(id) {
@@ -591,70 +483,9 @@
       }
     }
 
-    function setCategory(id) {
-      currentCategory = id;
-      renderCategories();
-      renderMaterials();
-    }
-
-    function scrollToExtras() {
-      const el = document.getElementById('atividades-extras-section');
-      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-
-    function openModal(id) {
-      const item = materials.find(m => m.id === id);
-      if (!item) return;
-
-      document.getElementById('modalTitle').textContent = item.title;
-      document.getElementById('modalCategory').textContent = item.category;
-      document.getElementById('modalImage').src = item.thumbnailUrl;
-      document.getElementById('modalImage').alt = item.title;
-      document.getElementById('modalDriveLink').href = item.pdfUrl;
-
-      document.getElementById('modalOverlay').classList.remove('hidden');
-    }
-
-    function closeModal() {
-      document.getElementById('modalOverlay').classList.add('hidden');
-    }
-
-    // Event listeners
-    document.getElementById('modalCloseBtn').onclick = closeModal;
-    document.getElementById('modalCloseBottomBtn').onclick = closeModal;
-    document.getElementById('modalBackdrop').onclick = closeModal;
-
-    const searchInput = document.getElementById('searchInput');
-    const clearSearch = document.getElementById('clearSearch');
-
-    searchInput.addEventListener('input', (e) => {
-      searchQuery = e.target.value;
-      if (searchQuery) {
-        clearSearch.classList.remove('hidden');
-      } else {
-        clearSearch.classList.add('hidden');
-      }
-      renderMaterials();
-    });
-
-    clearSearch.onclick = () => {
-      searchInput.value = '';
-      searchQuery = '';
-      clearSearch.classList.add('hidden');
-      renderMaterials();
-    };
-
-    document.getElementById('resetFilterBtn').onclick = () => {
-      searchInput.value = '';
-      searchQuery = '';
-      clearSearch.classList.add('hidden');
-      setCategory('all');
-    };
-
-    // Initial render
-    renderCategories();
-    renderMaterials();
-    renderExtras();
+    // Render inicial
+    renderTusMateriales();
+    renderBonos();
     renderFaqs();
   </script>
 </body>

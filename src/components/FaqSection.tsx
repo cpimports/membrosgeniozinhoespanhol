@@ -30,10 +30,10 @@ export const FaqSection: React.FC = () => {
           </div>
           <div>
             <h2 className="text-xl font-bold text-primary">
-              Perguntas Frequentes & Central de Ajuda
+              Preguntas Frecuentes & Centro de Ayuda
             </h2>
             <p className="text-xs sm:text-sm text-muted-foreground mt-0.5">
-              Tire suas dúvidas sobre impressão, montagem e acesso aos materiais.
+              Resuelve tus dudas sobre impresión, montaje y acceso a los materiales.
             </p>
           </div>
         </div>
@@ -70,7 +70,7 @@ export const FaqSection: React.FC = () => {
         {/* WhatsApp support CTA */}
         <div className="pt-4 border-t border-border/50 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-muted-foreground text-center sm:text-left">
-            Ainda tem dúvidas ou precisa de ajuda com seu acesso?
+            ¿Aún tienes dudas o necesitas ayuda con tu acceso?
           </p>
           <a
             href="https://wa.me/5514998411853"
@@ -79,7 +79,7 @@ export const FaqSection: React.FC = () => {
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs bg-[#25D366] hover:bg-[#20ba59] text-white shadow-sm hover:shadow-md transition-all hover:scale-102"
           >
             <WhatsAppIcon className="w-4 h-4 fill-white" />
-            <span>Falar no Suporte via WhatsApp</span>
+            <span>Hablar con Soporte por WhatsApp</span>
           </a>
         </div>
       </div>

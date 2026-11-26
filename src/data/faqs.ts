@@ -3,27 +3,27 @@ import { FaqItem } from '../types';
 export const faqItems: FaqItem[] = [
   {
     "id": "item-1",
-    "question": "Como faço para baixar e abrir os materiais?",
-    "answer": "Basta clicar no botão 'Abrir Drive' em qualquer card ou no botão 'Pasta Geral Drive' no topo da página. Os arquivos estão organizados em pastas no Google Drive em formato PDF, prontos para download e impressão em qualquer computador, celular ou tablet."
+    "question": "¿Cómo descargo y abro los materiales?",
+    "answer": "Solo haz clic en el botón 'Acceder' en cualquiera de las carpetas de arriba. Los archivos están organizados en Google Drive en formato PDF, listos para descargar e imprimir desde cualquier computadora, teléfono o tableta."
   },
   {
     "id": "item-2",
-    "question": "Qual o melhor papel e configuração para impressão?",
-    "answer": "Para atividades de traçado, pintura e escrita, recomendamos papel sulfite A4 comum (75g ou 90g). Para tabuleiros, jogos de pareamento e cartões de rotina, sugerimos papel de maior gramatura (Offset 180g ou Papel Fotográfico Fosco 180g) para proporcionar maior firmeza nas mãozinhas."
+    "question": "¿Cuál es el mejor papel y configuración para imprimir?",
+    "answer": "Para actividades de trazo, colorear y escritura, recomendamos papel bond A4 común (75g o 90g). Para tableros y tarjetas, sugerimos papel de mayor gramaje (180g o papel fotográfico mate) para mayor firmeza."
   },
   {
     "id": "item-3",
-    "question": "Como montar os jogos com velcro para durar anos?",
-    "answer": "Você pode plastificar as folhas impressas com Polaseal (laminadora) ou aplicar papel contact transparente frente e verso. Em seguida, recorte as peças móveis e cole pedacinhos de velcro adesivo tipo moeda (redondo). Assim, o material fica 100% reutilizável e muito prazeroso para a criança!"
+    "question": "¿Cómo plastificar los juegos para que duren años?",
+    "answer": "Puedes plastificar las hojas impresas con una laminadora o aplicar papel contact transparente por ambos lados. Luego recorta las piezas y coloca velcro adhesivo redondo para que el material sea 100% reutilizable."
   },
   {
     "id": "item-4",
-    "question": "Os materiais são adaptados para crianças atípicas (TEA / TDAH)?",
-    "answer": "Sim! Grande parte do acervo (como pareamento visual, cartões de comunicação PECS, rotinas visuais, semáforo dos alimentos e atividades sensoriais) foi desenhado com alto contraste, instruções claras e foco visual para apoiar o desenvolvimento cognitivo e emocional de crianças atípicas."
+    "question": "¿Los materiales están adaptados para niños con TEA o TDAH?",
+    "answer": "¡Sí! Gran parte del material fue diseñado con alto contraste, instrucciones claras y apoyo visual para favorecer el desarrollo cognitivo y emocional de niños con necesidades educativas especiales."
   },
   {
     "id": "item-5",
-    "question": "Como faço para falar com o suporte?",
-    "answer": "Nossa equipe está disponível de segunda a sexta-feira para ajudar você com qualquer dúvida de acesso ou download. Basta clicar no botão verde do WhatsApp presente no topo ou no rodapé do portal."
+    "question": "¿Cómo me comunico con el soporte?",
+    "answer": "Nuestro equipo está disponible de lunes a viernes para ayudarte con cualquier duda de acceso. Solo haz clic en el botón de WhatsApp ubicado en el portal."
   }
 ];
